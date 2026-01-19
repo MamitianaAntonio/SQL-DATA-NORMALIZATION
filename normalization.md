@@ -101,3 +101,23 @@ Postal code depends on city, not on user.
 🧪 **Example (Before / After)**
 
 ❌ **Not normalized**
+Client(id, name, Products)
+
+✅ **Normalized**
+Client(id, name)
+Products(id, name)
+Order(client_id, product_id)
+
+---
+
+💡 **Why Normalization Matters**
+✔ Cleaner database
+✔ Less redundancy
+✔ Easier updates
+✔ Better performance
+✔ More professional database design
+
+---
+
+📝 **Personal Note**
+Normalization helps structure a database correctly by separating concerns and avoiding duplicated data. It improves consistency and long-term maintainability.
